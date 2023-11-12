@@ -17,7 +17,14 @@ $ cd build
 ```
 ### Install dependencies
 ```bash
+$ sudo apt install dia
+$ sudo apt install g++
+$ sudo apt install lcov
+$ sudo apt install gcovr
 $ sudo apt install cmake
+$ sudo apt-get install libxml2-dev
+$ sudo apt-get install libsfml-dev
+$ sudo apt-get install libboost-test-dev
 ```
 ### Compile the project
 ```bash
@@ -34,3 +41,8 @@ $ ./run_test.sh
 ```bash
 $ firefox code-coverage/index.html
 ```
+### Launch elements
+From the parent folder, run the following command to see a first implementation of the game rendering :
+```bash
+$ ./bin/client
+``
