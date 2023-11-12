@@ -45,4 +45,4 @@ $ firefox code-coverage/index.html
 From the parent folder, run the following command to see a first implementation of the game rendering :
 ```bash
 $ ./bin/client
-``
+```
